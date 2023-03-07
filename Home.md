@@ -12,6 +12,6 @@ This wiki is designed to act as a collection point to assist with design of a se
 [Guardian Article](https://www.theguardian.com/world/2023/mar/06/long-covid-unanswered-question-doctors-stigma)
 
 # My GoTo's
-[Mike Honey - ongoing variant mapping and tracking](https://twitter.com/Mike_Honey_)
-[Next Strain](https://nextstrain.org/#tools)
-[Comorbidities, multi morbidity and Covid-19](https://rdcu.be/c618a)
+1. [Mike Honey - ongoing variant mapping and tracking](https://twitter.com/Mike_Honey_)
+1. [Next Strain](https://nextstrain.org/#tools)
+1. [Comorbidities, multi morbidity and Covid-19](https://rdcu.be/c618a)
