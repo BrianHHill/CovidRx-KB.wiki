@@ -1,6 +1,6 @@
 Welcome to the CovidRx-KB wiki!
 
-As a treating clinician working in the Allied Health space and prior contributor to the global research community at [CoronaWhy](https://github.com/CoronaWhy), I've been engaged with the initial pandemic response, watching it continue to spread and evolve but seeing people with lived experience of LongCovid deal with the frustration of finding treating clinicians informed about latest/best approaches to treatment protocols.
+As a treating clinician working in the Allied Health space and prior contributor to the global research community at [CoronaWhy](https://github.com/CoronaWhy), I've been engaged with the initial pandemic response, watching it continue to [spread and evolve](https://github.com/Mike-Honey/covid-19-genomes) but seeing people with lived experience of LongCovid deal with the frustration of finding treating clinicians informed about latest/best approaches to treatment protocols.
 
 Whilst its mind boggling that public health and civic agencies across the world still wrestle with adequate WHS approaches to control spread and suppress infection, given the virus is airborne, there's still so much to do in alleviating long term suffering arising from the constellation of ways that the virus and its mutations attack our bodies.
 
