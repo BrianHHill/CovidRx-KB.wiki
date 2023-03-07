@@ -13,3 +13,5 @@ This wiki is designed to act as a collection point to assist with design of a se
 
 # My GoTo's
 [Mike Honey - ongoing variant mapping and tracking](https://twitter.com/Mike_Honey_)
+[Next Strain](https://nextstrain.org/#tools)
+[Comorbidities, multi morbidity and Covid-19](https://rdcu.be/c618a)
