@@ -1,0 +1,12 @@
+Welcome to the CovidRx-KB wiki!
+
+As a treating clinician working in the Allied Health space and prior contributor to the global research community at CoronaWhy, I've been engaged with the initial pandemic response, watching it continue to spread and evolve but seeing people with lived experience of LongCovid deal with the frustration of finding treating clinicians informed about latest best approaches to treatment protocols.
+
+Whilst its mind boggling that agencies across the world still wrestle with adequate WHS approaches to control spread and suppress infection, given the virus is airborne, there's still so much to do in alleviating long term suffering arising from the constellation of ways that the virus and its mutations attack our bodies.
+
+I've worked in the Digital Health space for some time and know we did a lot of work at CoronaWhy to help accelerate research synthesis using Natural Language Processing approaches to trawl through the emerging body of knowledge about SARS-COV-2 from its early stages. Roll forward 3 years post pandemic and as a cohort of clinicians we're still well short of where our patients need us to be.
+
+This wiki and Repo is designed to act as a collection point to assist with design of a set of clinically relevant tools that reflects and engages with the lived experiences of LongCovid sufferers, each of which have a voice and valuable perspective, but assists clinicians in their treatment approaches and supports informed self-care approaches for LongCovid sufferers.
+
+My Why
+[Guardian Article](https://www.theguardian.com/world/2023/mar/06/long-covid-unanswered-question-doctors-stigma)
