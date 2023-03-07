@@ -15,3 +15,10 @@ This wiki is designed to act as a collection point to assist with design of a se
 1. [Mike Honey - ongoing variant mapping and tracking](https://twitter.com/Mike_Honey_)
 1. [Next Strain](https://nextstrain.org/#tools)
 1. [Comorbidities, multi morbidity and Covid-19](https://rdcu.be/c618a)
+1. [Pacing protocols for energy conservation - ME/CFS related but relevant](http://www.meaction.net/wp-content/uploads/2021/02/Pacing-and-Management-Guide-for-ME_CFS-9.pdf)
+
+# Emerging Apps
+1. [Visible App](https://www.theguardian.com/society/2022/nov/28/long-covid-the-patient-whos-made-an-app-to-track-its-symptoms)
+
+# Support Communities
+1. [LongCovidSOS](https://www.longcovidsos.org/research)
